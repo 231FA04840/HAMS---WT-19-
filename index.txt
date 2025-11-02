@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEVA Hospital Directory</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      background: #f4f9ff;
+      color: #222;
+    }
+    header {
+      background: #0078d7;
+      color: #fff;
+      padding: 15px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: 500;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+      background: linear-gradient(to right, #e3f2fd, #f1f8ff);
+    }
+    .hero h2 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 18px;
+      color: #444;
+    }
+    .hero a {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      border-radius: 6px;
+      background: #0078d7;
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .hero a:hover {
+      background: #005fa3;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .card h4 {
+      margin-top: 0;
+      color: #0078d7;
+    }
+    .auth-container {
+      max-width: 400px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .auth-container h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .input-group {
+      margin-bottom: 15px;
+    }
+    .input-group label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+    .input-group input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-family: inherit;
+    }
+    .btn-auth {
+      width: 100%;
+      background: #0078d7;
+      color: #fff;
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .btn-auth:hover {
+      background: #005fa3;
+    }
+    .appointment-form form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0078d7;
+      color: white;
+    }
+    .navlink {
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>SEVA Hospital Directory</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#directory">Directory</a>
+      <a href="#register">Register</a>
+      <a href="#login">Login</a>
+      <a href="#appointment">Appointment</a>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="hero">
+    <h2>Welcome to SEVA Hospital Portal</h2>
+    <p>Find trusted hospitals in Tenali, Guntur, Vijayawada, and Mangalagiri. Book appointments easily and access expert medical care.</p>
+    <a href="#register">Get Started</a>
+  </section>
+
+  <!-- Directory Section -->
+  <section id="directory">
+    <h2>Hospital Directory</h2>
+    <div class="grid">
+      <div class="card">
+        <h4>Health Hospitals (Tenali)</h4>
+        <p><b>Specialty:</b> General, Emergency</p>
+        <p><b>Address:</b> Prakasam Rd, Tenali</p>
+        <p><b>Phone:</b> 08644 226060</p>
+      </div>
+      <div class="card">
+        <h4>Sri Chakra Super Speciality Hospital (Tenali)</h4>
+        <p><b>Specialty:</b> Orthopedics, Multi-Speciality</p>
+        <p><b>Address:</b> Lecturers Colony, Tenali</p>
+        <p><b>Phone:</b> 08644 228899</p>
+      </div>
+      <div class="card">
+        <h4>KIMS Hospital (Tenali)</h4>
+        <p><b>Specialty:</b> Multi-Speciality, Emergency</p>
+        <p><b>Address:</b> 6JVW+CFX</p>
+        <p><b>Phone:</b> 08622 916357</p>
+      </div>
+      <div class="card">
+        <h4>Aster Ramesh Hospitals (Guntur)</h4>
+        <p><b>Specialty:</b> Super-Speciality, Cardiology</p>
+        <p><b>Address:</b> Collector Office Rd, Guntur</p>
+        <p><b>Phone:</b> 0863 237 7777</p>
+      </div>
+      <div class="card">
+        <h4>Narayana Superspeciality Hospital (Guntur)</h4>
+        <p><b>Specialty:</b> Pediatrics, Neurology</p>
+        <p><b>Address:</b> Old Club Rd, Guntur</p>
+        <p><b>Phone:</b> 09542 432277</p>
+      </div>
+      <div class="card">
+        <h4>Manipal Hospitals (Guntur)</h4>
+        <p><b>Specialty:</b> Multi-Speciality, Emergency</p>
+        <p><b>Address:</b> Ring Rd, Guntur</p>
+        <p><b>Phone:</b> 0863 2564455</p>
+      </div>
+      <div class="card">
+        <h4>Andhra Hospitals (Vijayawada)</h4>
+        <p><b>Specialty:</b> General, Pediatrics, Cardiology</p>
+        <p><b>Address:</b> Eluru Rd, Vijayawada</p>
+        <p><b>Phone:</b> 0866 2435500</p>
+      </div>
+      <div class="card">
+        <h4>NRI General Hospital (Mangalagiri)</h4>
+        <p><b>Specialty:</b> Super-Speciality, Research</p>
+        <p><b>Address:</b> Chinnakakani, Mangalagiri</p>
+        <p><b>Phone:</b> 08645 235678</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Register Section -->
+  <section id="register">
+    <div class="auth-container">
+      <h2>Register</h2>
+      <form>
+        <div class="input-group">
+          <label>Full Name</label>
+          <input type="text" placeholder="Enter your name" required />
+        </div>
+        <div class="input-group">
+          <label>Email</label>
+          <input type="email" placeholder="Enter your email" required />
+        </div>
+        <div class="input-group">
+          <label>Password</label>
+          <input type="password" placeholder="Enter your password" required />
+        </div>
+        <button class="btn-auth" type="submit">Register</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Login Section -->
+  <section id="login">
+    <div class="auth-container">
+      <h2>Login</h2>
+      <form onsubmit="event.preventDefault(); alert('Login Successful! Redirecting to Appointment...'); window.location='#appointment';">
+        <div class="input-group">
+          <label>Email</label>
+          <input type="email" placeholder="Enter your email" required />
+        </div>
+        <div class="input-group">
+          <label>Password</label>
+          <input type="password" placeholder="Enter your password" required />
+        </div>
+        <button class="btn-auth" type="submit">Login</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Appointment Section -->
+  <section id="appointment" class="appointment-form">
+    <h2>Book an Appointment</h2>
+    <form onsubmit="event.preventDefault(); alert('Your appointment has been booked successfully!');">
+      <label>Full Name</label>
+      <input type="text" placeholder="Enter your name" required />
+
+      <label>Phone Number</label>
+      <input type="tel" placeholder="Enter your phone number" required />
+
+      <label>Select Hospital</label>
+      <select required>
+        <option value="">-- Choose Hospital --</option>
+        <option>Health Hospitals (Tenali)</option>
+        <option>Sri Chakra Super Speciality Hospital (Tenali)</option>
+        <option>KIMS Hospital (Tenali)</option>
+        <option>Aster Ramesh Hospitals (Guntur)</option>
+        <option>Narayana Superspeciality Hospital (Guntur)</option>
+        <option>Manipal Hospitals (Guntur)</option>
+        <option>Andhra Hospitals (Vijayawada)</option>
+        <option>NRI General Hospital (Mangalagiri)</option>
+      </select>
+
+      <label>Preferred Date</label>
+      <input type="date" required />
+
+      <label>Additional Notes</label>
+      <textarea placeholder="Describe your concern (optional)"></textarea>
+
+      <button class="btn-auth" type="submit">Submit Appointment</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2025 SEVA Hospital Directory — Tenali | Guntur | Vijayawada | Mangalagiri
+  </footer>
+</body>
+</html>
